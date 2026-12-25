@@ -50,7 +50,7 @@ footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--edge);color:v
   <header class="top">
     <div class="brand"><img src="logo.png" alt="FinanceOS logo" /><span>FinanceOS</span></div>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: 2 June 2026 &nbsp;•&nbsp; Effective: 2 June 2026</p>
+    <p class="meta">Last updated: 26 December 2026 &nbsp;•&nbsp; Effective: 26 December 2026</p>
   </header>
 
   <p>This Privacy Policy explains how <strong>FinanceOS</strong> ("FinanceOS", "we", "us", or "our")
@@ -69,10 +69,13 @@ footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--edge);color:v
   <h3>1.1 Information you provide</h3>
   <ul>
     <li><strong>Account information</strong> — name, email address, profile photo, and authentication
-      identifiers when you register or sign in with your email and password.</li>
+      identifiers when you register or sign in with your email and password. If you choose
+      "Continue with Google", we receive your basic Google profile information (such as your name,
+      email address, and profile photo) and a Google account identifier. We never receive your Google password.</li>
     <li><strong>Financial information you enter</strong> — expenses, incomes, transactions, group splits,
       ledger/khata entries, debts and balances, budgets, savings goals, categories, notes, and receipts.</li>
     <li><strong>Content you upload</strong> — photos of receipts or bills, and images you choose to attach.</li>
+    <li><strong>AI assistant messages</strong> — questions you type or dictate to the AI assistant, and its replies.</li>
     <li><strong>Communications</strong> — messages you send to support and feedback you submit.</li>
   </ul>
 
@@ -82,6 +85,10 @@ footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--edge);color:v
       language, and a device identifier, used for security, diagnostics, and compatibility.</li>
     <li><strong>Usage &amp; diagnostics</strong> — feature usage, crash reports, and performance data
       (in production builds) to improve reliability.</li>
+    <li><strong>Security logs</strong> — IP address and device or browser details recorded with sign-ins and
+      active sessions, used to protect your account.</li>
+    <li><strong>Push notification token</strong> — a token that identifies your app installation, used to
+      deliver notifications to your device.</li>
     <li><strong>Advertising identifier</strong> — used by Google AdMob to serve and measure ads
       (see Section 5).</li>
   </ul>
@@ -92,7 +99,8 @@ footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--edge);color:v
     <tr><th>Permission</th><th>Why it is used</th></tr>
     <tr><td>Camera</td><td>To photograph receipts and scan QR codes for expense capture.</td></tr>
     <tr><td>Photos / Media</td><td>To let you attach an existing receipt image from your gallery.</td></tr>
-    <tr><td>Microphone</td><td>For voice entry of expenses (speech is processed by your device's speech recognizer).</td></tr>
+    <tr><td>Microphone</td><td>For voice entry of expenses (speech is processed by your device's speech recognition service, which may be provided by Google).</td></tr>
+    <tr><td>Notifications</td><td>To send you reminders, alerts, and service messages.</td></tr>
     <tr><td>Biometric / Fingerprint</td><td>To lock and unlock the app locally on your device.</td></tr>
     <tr><td>Internet / Network state</td><td>To sync your data with our servers and check connectivity.</td></tr>
   </table>
@@ -121,7 +129,8 @@ footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--edge);color:v
     <li><strong>With other users you choose</strong> — when you add someone to a group or shared ledger,
       relevant entries, balances, and your display name are visible to those members.</li>
     <li><strong>Service providers</strong> — vendors who process data on our behalf under contract,
-      such as cloud hosting and infrastructure.</li>
+      such as cloud hosting, email delivery, push notifications, sign-in, receipt scanning, and AI
+      processing (see Section 5).</li>
     <li><strong>Payment processing</strong> — in-app purchases on Android are handled by Google Play
       Billing (see Section 5).</li>
     <li><strong>Legal &amp; safety</strong> — when required by law, regulation, legal process, or to protect
@@ -137,6 +146,23 @@ footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--edge);color:v
       <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Policy</a></li>
     <li><strong>Google Play Billing</strong> — in-app subscriptions and payment processing on Android.
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Policy</a></li>
+    <li><strong>Google Sign-In</strong> — if you choose "Continue with Google", Google verifies your identity
+      and shares your basic profile information with us.
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Policy</a></li>
+    <li><strong>Firebase Authentication (Google)</strong> — used for password resets. If you sign in with an
+      email and password, your email address and password are also sent to Firebase Authentication, so
+      that it can send you a reset link and verify it.
+      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Policy</a></li>
+    <li><strong>Firebase Cloud Messaging (Google)</strong> — delivers push notifications, using your push
+      notification token and the content of the notification.
+      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Policy</a></li>
+    <li><strong>OpenAI</strong> — powers the AI assistant, insights, forecasts, and budget advice. When these
+      features run, we send OpenAI your messages to the assistant and relevant financial information, such
+      as your name, income and spending totals, spending categories, recent transactions (including
+      descriptions), budgets, savings goals, and ledger totals.
+      <a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener">Policy</a></li>
+    <li><strong>Google Cloud Vision</strong> — may be used to read text from receipt images you scan.
+      <a href="https://cloud.google.com/terms/cloud-privacy-notice" target="_blank" rel="noopener">Policy</a></li>
   </ul>
   <p>Subscription payments are processed by Google Play Billing; FinanceOS does not store your card or
   bank credentials.</p>
